@@ -1,0 +1,2 @@
+this is a new about.txt file
+this is for the project intro
